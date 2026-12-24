@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Voice Assistant",
+  "description": "Hands-free AI voice assistant with wake-word commands, app launching, WhatsApp messaging, timers, and smart notes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
